@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>CRUMBL - Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">CRUMBL</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="product.html" class="nav-link">Cookies</a></li>
+            <li><a href="cart.html" class="nav-link active">Cart <span class="cart-count">(0)</span></a></li>
+            <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <h1>Your Cookie Cart</h1>
+        <div id="cart-items">
+            <div class="empty-cart">
+                <p>Your cart is empty!</p>
+                <p class="empty-cart-message">Start ordering to add items to your cart</p>
+                <button class="cta-button" onclick="window.location.href='product.html'">Continue Shopping</button>
+            </div>
+        </div>
+        <div class="cart-total">
+            <h3>Total: $<span id="total-price">0</span></h3>
+            <button class="checkout-btn" onclick="checkout()">Checkout</button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 CRUMBL.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

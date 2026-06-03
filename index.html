@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CRUMBL - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="bg-cookies"> 
+            <video autoplay muted loop id="bg-cookies">
+                <source src="COOKIES.mp4" type="video/mp4">
+            </video> 
+    </section>
+
+    <nav class="navbar">
+        <div class="logo">CRUMBL</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li><a href="product.html" class="nav-link">Cookies</a></li>
+            <li><a href="cart.html" class="nav-link">Cart <span class="cart-count">(0)</span></a></li>
+            <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <div class="hero">
+            <h1>Welcome to CRUMBL</h1>
+            <p>Your one-stop shop for delicious cookies!</p>
+            <button class="cta-button" onclick="window.location.href='product.html'">Order Now</button>
+        </div>
+        <div class="featured-products">
+            <h2>Cookies of the WEEK</h2>
+            <div class="marquee-container">
+                <div class="marquee-content">
+                    <div class="product-card">
+                        <img src="FruityCerealMilkTresLechesCake.avif" alt="Product 1">
+                        <h3>Fruity Cereal Milk Tres Leches Cake</h3>
+                        <p class="price">$25.00</p>
+                        <button class="add-to-cart" onclick="addToCart('Fruity Cereal Milk Tres Leches Cake', 25)">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="FrostedStrawberryCookie.avif" alt="Product 2">
+                        <h3>Frosted Strawberry Cookie</h3>
+                        <p class="price">$15.00</p>
+                        <button class="add-to-cart" onclick="addToCart('Frosted Strawberry Cookie', 15)">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="Pink Doughnut Cookie.jfif" alt="Product 3">
+                        <h3>Pink Doughnut Cookie</h3>
+                        <p class="price">$20.00</p>
+                        <button class="add-to-cart" onclick="addToCart('Pink Doughnut Cookie', 20)">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="French Toast Cookie.jfif" alt="Product 1">
+                        <h3>French Toast Cookie</h3>
+                        <p class="price">$25.00</p>
+                        <button class="add-to-cart" onclick="addToCart('French Toast Cookie', 25)">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="Brownie Batter cookie.jfif" alt="Product 2">
+                        <h3>Brownie Butter Cookie</h3>
+                        <p class="price">$15.00</p>
+                        <button class="add-to-cart" onclick="addToCart('Brownie Butter Cookie', 15)">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="S'mores Cookie.png" alt="Product 3">
+                        <h3>S'mores Cookie</h3>
+                        <p class="price">$20.00</p>
+                        <button class="add-to-cart" onclick="addToCart('S\\', 'mores Cookie', 20)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 CRUMBL.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

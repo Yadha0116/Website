@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>CRUMBL - Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">CRUMBL</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="products.html" class="nav-link">Products</a></li>
+            <li><a href="cart.html" class="nav-link">Cart <span class="cart-count">(0)</span></a></li>
+            <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <h1>Contact Us</h1>
+        <div class="contact-form">
+            <form onsubmit="submitForm(event)">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+        <div class="contact-info">
+            <h3>Contact Information</h3>
+            <p>Email: contact@crumbl.com</p>
+            <p>Phone: +1 234 567 890</p>
+            <p>Address: 123 222 Street, 999 Town</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 CRUMBL.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
